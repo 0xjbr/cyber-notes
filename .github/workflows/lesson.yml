@@ -1,0 +1,57 @@
+name: Check and publish lesson
+
+# A lesson pushed to a claude/... branch is checked, added to main and published.
+on:
+  push:
+    branches: ["claude/**"]
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: lesson
+
+jobs:
+  lesson:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      BRANCH: ${{ github.ref_name }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: astral-sh/setup-uv@v7
+      - name: Install the tools from main
+        run: uv sync --locked
+      - name: Bring in the lesson
+        run: |
+          git config user.name "0xjbr"
+          git config user.email "45270893+0xjbr@users.noreply.github.com"
+          git fetch origin "refs/heads/$BRANCH"
+          git merge --squash FETCH_HEAD
+      - name: Check the lesson
+        run: uv run --no-sync check_lesson.py | tee /tmp/result.txt
+        shell: bash
+      - run: uv run --no-sync python -m unittest discover -s tests
+      - run: uv run --no-sync mkdocs build --strict
+      - name: Check that the Mermaid drawings work
+        env:
+          PUPPETEER_SKIP_DOWNLOAD: "true"
+        run: |
+          echo '{"executablePath":"/usr/bin/google-chrome","args":["--no-sandbox"]}' > /tmp/chrome.json
+          git diff --cached --name-only --diff-filter=A -- 'docs/*.md' | while read -r file; do
+            if grep -q '^```mermaid' "$file"; then
+              npx --yes @mermaid-js/mermaid-cli@12.2.0 -p /tmp/chrome.json -i "$file" -o /tmp/drawings.md < /dev/null
+            fi
+          done
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git commit -m "$(sed -n 's/^Ready: //p' /tmp/result.txt)"
+          git push origin HEAD:main
+          gh workflow run publish.yml --ref main
+          git push origin --delete "$BRANCH"

@@ -100,6 +100,9 @@ def output(*command):
 
 
 def new():
+    # Get the lessons that were published automatically, so the day number is right.
+    if not run("git", "pull", "--rebase", "--autostash", "--quiet"):
+        print("Could not get the newest lessons from GitHub. The day number may be wrong.")
     print("\nWhich field?\n")
     for number, (_, name, _) in enumerate(FIELDS, 1):
         print(f"  {number:2}. {name}")

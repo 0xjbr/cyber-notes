@@ -14,6 +14,12 @@ You need [uv](https://docs.astral.sh/uv/) and git. On Windows, double-click `not
 
 On other systems use `uv run notes.py`.
 
+## The daily lesson
+
+A scheduled task writes one lesson every day at 9:00 in Riyadh, following [AUTHORING.md](AUTHORING.md). It pushes to a `claude/` branch. `lesson.yml` checks the lesson and publishes it only if every check passes. You can still write extra lessons yourself.
+
+To change the style or the rules, edit `AUTHORING.md`. To choose what comes next, edit `docs/roadmap.md`.
+
 ## Add drawings
 
 **A diagram written as text** works inside any lesson:
@@ -49,6 +55,7 @@ There is a [list of Mermaid diagram types](https://mermaid.js.org/intro/).
 | `diagrams/` | SVG drawings |
 | `fields.py` | The list of fields in the menu |
 | `hooks.py` | Builds the menu and lesson lists |
+| `check_lesson.py` | Checks the daily lesson before it goes online |
 | `docs/assets/css/site.css` | Colours and layout |
 
 ---
