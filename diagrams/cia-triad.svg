@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 710 402" role="img" aria-label="The CIA triad: confidentiality, integrity and availability around your data">
+<path d="M355 95 175 300H535Z" class="line"/>
+<rect x="245" y="20" width="220" height="76" rx="8" class="safe"/><text x="355.0" y="55.0" class="m b">Confidentiality</text><text x="355.0" y="74.0" class="m s">Only the right people see it</text>
+<rect x="40" y="290" width="230" height="76" rx="8" class="safe"/><text x="155.0" y="325.0" class="m b">Integrity</text><text x="155.0" y="344.0" class="m s">Nobody changed it secretly</text>
+<rect x="440" y="290" width="230" height="76" rx="8" class="safe"/><text x="555.0" y="325.0" class="m b">Availability</text><text x="555.0" y="344.0" class="m s">It works when you need it</text>
+<text x="355" y="212" class="m b">Your data</text>
+<text x="355" y="232" class="m s">needs all three</text>
+<text x="480" y="55" class="badt">Broken by: a data leak</text>
+<text x="155" y="390" class="m badt">Broken by: tampering</text>
+<text x="555" y="390" class="m badt">Broken by: an outage</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 710 250" role="img" aria-label="A message travels from your laptop through a router and the internet to a server. Without encryption a listener on the path can read it">
+<rect x="5" y="40" width="125" height="66" rx="8" class="box"/><text x="67.5" y="70.0" class="m b">Your laptop</text><text x="67.5" y="89.0" class="m s">192.168.1.20</text>
+<path d="M132 73L183.0 73.0" class="line "/><polygon points="193.0,73.0 183.0,78.0 183.0,68.0" class="tip "/>
+<rect x="195" y="40" width="125" height="66" rx="8" class="box"/><text x="257.5" y="70.0" class="m b">Router</text><text x="257.5" y="89.0" class="m s">your gateway</text>
+<path d="M322 73L373.0 73.0" class="line "/><polygon points="383.0,73.0 373.0,78.0 373.0,68.0" class="tip "/>
+<rect x="385" y="40" width="125" height="66" rx="8" class="box"/><text x="447.5" y="70.0" class="m b">Internet</text><text x="447.5" y="89.0" class="m s">many hops</text>
+<path d="M512 73L563.0 73.0" class="line "/><polygon points="573.0,73.0 563.0,78.0 563.0,68.0" class="tip "/>
+<rect x="575" y="40" width="125" height="66" rx="8" class="box"/><text x="637.5" y="70.0" class="m b">Server</text><text x="637.5" y="89.0" class="m s">port 443</text>
+<path d="M447 108L447.0 153.0" class="line evil"/><polygon points="447.0,163.0 442.0,153.0 452.0,153.0" class="tip evil"/>
+<rect x="357" y="165" width="180" height="66" rx="8" class="bad"/><text x="447.0" y="195.0" class="m b">Listener</text><text x="447.0" y="214.0" class="m s">on the same path</text>
+<text x="5" y="190" class="b badt">HTTP:</text>
+<text x="60" y="190" class="">the listener can read the message</text>
+<text x="5" y="216" class="b goodt">HTTPS:</text>
+<text x="66" y="216" class="">the listener sees scrambled bytes</text>
+</svg>

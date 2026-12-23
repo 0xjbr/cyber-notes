@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 710 325" role="img" aria-label="Shared responsibility: you always protect your data and accounts; the provider takes more layers as you move from IaaS to PaaS to SaaS">
+<text x="5" y="92" class="b">Your data</text>
+<text x="5" y="134" class="b">Accounts and access</text>
+<text x="5" y="176" class="b">Apps</text>
+<text x="5" y="218" class="b">Operating system</text>
+<text x="5" y="260" class="b">Network and servers</text>
+<text x="5" y="302" class="b">Building and power</text>
+<text x="275" y="22" class="m b">IaaS</text>
+<text x="275" y="42" class="m s">a virtual machine</text>
+<rect x="195" y="66" width="160" height="36" rx="6" class="safe"/><text x="275" y="89" class="m b">You</text>
+<rect x="195" y="108" width="160" height="36" rx="6" class="safe"/><text x="275" y="131" class="m b">You</text>
+<rect x="195" y="150" width="160" height="36" rx="6" class="safe"/><text x="275" y="173" class="m b">You</text>
+<rect x="195" y="192" width="160" height="36" rx="6" class="safe"/><text x="275" y="215" class="m b">You</text>
+<rect x="195" y="234" width="160" height="36" rx="6" class="box"/><text x="275" y="257" class="m s">Provider</text>
+<rect x="195" y="276" width="160" height="36" rx="6" class="box"/><text x="275" y="299" class="m s">Provider</text>
+<text x="447" y="22" class="m b">PaaS</text>
+<text x="447" y="42" class="m s">an app platform</text>
+<rect x="367" y="66" width="160" height="36" rx="6" class="safe"/><text x="447" y="89" class="m b">You</text>
+<rect x="367" y="108" width="160" height="36" rx="6" class="safe"/><text x="447" y="131" class="m b">You</text>
+<rect x="367" y="150" width="160" height="36" rx="6" class="safe"/><text x="447" y="173" class="m b">You</text>
+<rect x="367" y="192" width="160" height="36" rx="6" class="box"/><text x="447" y="215" class="m s">Provider</text>
+<rect x="367" y="234" width="160" height="36" rx="6" class="box"/><text x="447" y="257" class="m s">Provider</text>
+<rect x="367" y="276" width="160" height="36" rx="6" class="box"/><text x="447" y="299" class="m s">Provider</text>
+<text x="619" y="22" class="m b">SaaS</text>
+<text x="619" y="42" class="m s">ready software</text>
+<rect x="539" y="66" width="160" height="36" rx="6" class="safe"/><text x="619" y="89" class="m b">You</text>
+<rect x="539" y="108" width="160" height="36" rx="6" class="safe"/><text x="619" y="131" class="m b">You</text>
+<rect x="539" y="150" width="160" height="36" rx="6" class="box"/><text x="619" y="173" class="m s">Provider</text>
+<rect x="539" y="192" width="160" height="36" rx="6" class="box"/><text x="619" y="215" class="m s">Provider</text>
+<rect x="539" y="234" width="160" height="36" rx="6" class="box"/><text x="619" y="257" class="m s">Provider</text>
+<rect x="539" y="276" width="160" height="36" rx="6" class="box"/><text x="619" y="299" class="m s">Provider</text>
+</svg>

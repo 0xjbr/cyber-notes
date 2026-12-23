@@ -1,0 +1,99 @@
+site_name: Cyber Notes
+site_url: https://0xjbr.github.io/cyber-notes/
+site_description: One cybersecurity idea a day, in simple English, with drawings.
+site_author: Saud Aljabri
+repo_url: https://github.com/0xjbr/cyber-notes
+repo_name: 0xjbr/cyber-notes
+edit_uri: edit/main/docs/
+copyright: >-
+  Programmed by Saud Aljabri<br>
+  Copyright © 2026 Saud Aljabri. All rights reserved.
+
+theme:
+  name: material
+  language: en
+  logo: assets/img/logo.svg
+  favicon: assets/img/logo.svg
+  font:
+    text: IBM Plex Sans
+    code: IBM Plex Mono
+  palette:
+    - scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+    - scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+  icon:
+    repo: fontawesome/brands/github
+    edit: material/pencil
+  features:
+    - navigation.indexes
+    - navigation.footer
+    - navigation.top
+    - navigation.tracking
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.code.annotate
+    - content.action.edit
+    - toc.follow
+
+# The sidebar menu is built by hooks.py. New lessons show up by themselves.
+hooks:
+  - hooks.py
+
+plugins:
+  - search
+  - tags
+
+markdown_extensions:
+  - abbr
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.keys
+  - pymdownx.mark
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
+extra_css:
+  - assets/css/site.css
+
+extra:
+  generator: false
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/0xjbr
+      name: 0xjbr on GitHub
+
+validation:
+  links:
+    not_found: warn
+    anchors: warn
+    absolute_links: warn

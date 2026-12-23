@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 710 285" role="img" aria-label="A risk matrix: likelihood against impact gives low, medium or high risk">
+<text x="108" y="62" class="s" text-anchor="end">Likely</text>
+<rect x="125" y="25" width="124" height="58" rx="6" class="box"/><text x="187.0" y="59.0" class="m b">Medium</text>
+<rect x="257" y="25" width="124" height="58" rx="6" class="bad"/><text x="319.0" y="59.0" class="m b">High</text>
+<rect x="389" y="25" width="124" height="58" rx="6" class="bad"/><text x="451.0" y="59.0" class="m b">High</text>
+<text x="108" y="128" class="s" text-anchor="end">Possible</text>
+<rect x="125" y="91" width="124" height="58" rx="6" class="safe"/><text x="187.0" y="125.0" class="m b">Low</text>
+<rect x="257" y="91" width="124" height="58" rx="6" class="box"/><text x="319.0" y="125.0" class="m b">Medium</text>
+<rect x="389" y="91" width="124" height="58" rx="6" class="bad"/><text x="451.0" y="125.0" class="m b">High</text>
+<text x="108" y="194" class="s" text-anchor="end">Rare</text>
+<rect x="125" y="157" width="124" height="58" rx="6" class="safe"/><text x="187.0" y="191.0" class="m b">Low</text>
+<rect x="257" y="157" width="124" height="58" rx="6" class="safe"/><text x="319.0" y="191.0" class="m b">Low</text>
+<rect x="389" y="157" width="124" height="58" rx="6" class="box"/><text x="451.0" y="191.0" class="m b">Medium</text>
+<text x="187" y="245" class="m s">Small</text>
+<text x="319" y="245" class="m s">Serious</text>
+<text x="451" y="245" class="m s">Severe</text>
+<text x="319" y="272" class="m b">Impact: how bad would it be?</text>
+<text x="5" y="20" class="b">Likelihood</text>
+<text x="550" y="60" class="b badt">High</text>
+<text x="550" y="80" class="s">Fix it now</text>
+<text x="550" y="126" class="b">Medium</text>
+<text x="550" y="146" class="s">Plan a fix</text>
+<text x="550" y="192" class="b goodt">Low</text>
+<text x="550" y="212" class="s">Accept and watch</text>
+</svg>

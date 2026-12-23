@@ -1,0 +1,74 @@
+---
+title: Roadmap
+---
+
+# Roadmap
+
+Topics planned for the first weeks. The order can change, and ticked topics are already published.
+
+## Foundations
+
+- [x] [The CIA triad](foundations/cia-triad.md)
+- [ ] Threat, vulnerability and risk
+- [ ] Authentication and authorization
+- [ ] Least privilege
+- [ ] Defence in depth
+
+## Networking
+
+- [ ] IP addresses and ports
+- [ ] What happens when you open a website
+- [ ] DNS, the phone book of the internet
+- [ ] TCP and UDP
+- [ ] What a firewall does
+
+## Linux and systems
+
+- [ ] Users, groups and permissions
+- [ ] Processes and services
+- [ ] Reading log files
+
+## Web security
+
+- [ ] Cookies and sessions
+- [ ] SQL injection
+- [ ] Cross-site scripting (XSS)
+- [ ] Broken access control
+- [ ] The OWASP Top 10
+
+## Cryptography
+
+- [ ] Hashing and encryption are different things
+- [ ] Symmetric and asymmetric keys
+- [ ] How passwords should be stored
+- [ ] What HTTPS protects, and what it doesn't
+
+## Ethical hacking
+
+- [ ] The steps of a penetration test
+- [ ] Rules of engagement
+- [ ] Bug bounty basics
+
+## Blue team and SOC
+
+- [ ] What a SOC does all day
+- [ ] SIEM in simple words
+- [ ] MITRE ATT&CK
+- [ ] The incident response cycle
+
+## Malware and forensics
+
+- [ ] Types of malware
+- [ ] How ransomware works
+- [ ] Phishing, step by step
+
+## Cloud security
+
+- [ ] Shared responsibility
+- [ ] Identity and access in the cloud
+
+## Governance and risk
+
+- [ ] Scoring a risk
+- [ ] NIST CSF and ISO 27001
+- [ ] Saudi rules: NCA ECC and PDPL

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 710 310" role="img" aria-label="A SOC funnel: millions of events become hundreds of alerts and a few real incidents">
+<path d="M10 20H450L385 100H75Z" class="box"/><path d="M83 110H377L320 190H140Z" class="box"/><path d="M147 200H313L275 280H185Z" class="bad"/>
+<text x="230" y="58" class="m b">Events</text>
+<text x="230" y="78" class="m s">everything that gets logged</text>
+<text x="230" y="145" class="m b">Alerts</text>
+<text x="230" y="165" class="m s">a rule matched</text>
+<text x="230" y="236" class="m b">Incidents</text>
+<text x="230" y="256" class="m s">real harm</text>
+<text x="480" y="55" class="b">Millions a day</text>
+<text x="480" y="75" class="s">collected by the SIEM</text>
+<text x="480" y="145" class="b">Hundreds a day</text>
+<text x="480" y="165" class="s">checked by tier 1 analysts</text>
+<text x="480" y="236" class="b">A few a month</text>
+<text x="480" y="256" class="s">handled by the response team</text>
+</svg>

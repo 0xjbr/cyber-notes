@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 710 320" role="img" aria-label="Defence in depth: an attacker gets past the people and network layers but is stopped at the device layer, before reaching the app and the data">
+<rect x="170" y="10" width="530" height="300" rx="12" class="box"/>
+<text x="435" y="31" class="m b">People</text>
+<rect x="218" y="40" width="434" height="240" rx="12" class="box"/>
+<text x="435" y="61" class="m b">Network</text>
+<rect x="266" y="70" width="338" height="180" rx="12" class="box"/>
+<text x="435" y="91" class="m b">Device</text>
+<rect x="314" y="100" width="242" height="120" rx="12" class="box"/>
+<text x="435" y="121" class="m b">App</text>
+<rect x="362" y="130" width="146" height="60" rx="12" class="safe"/>
+<text x="435" y="165" class="m b">Data</text>
+<rect x="5" y="130" width="100" height="60" rx="8" class="bad"/><text x="55.0" y="165.0" class="m b">Attacker</text>
+<path d="M107 160L252.0 160.0" class="line evil"/><polygon points="262.0,160.0 252.0,165.0 252.0,155.0" class="tip evil"/>
+<path d="M258 150l20 20M278 150l-20 20" class="line" style="stroke:var(--dg-bad);stroke-width:3"/>
+<text x="5" y="212" class="s">gets past some layers,</text>
+<text x="5" y="230" class="s">stopped by the next</text>
+</svg>

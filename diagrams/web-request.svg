@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 710 270" role="img" aria-label="A web request goes from browser to web server to database. Each step has its own weak point: XSS in the browser, broken access control at the server, SQL injection at the database">
+<rect x="5" y="20" width="170" height="70" rx="8" class="box"/><text x="90.0" y="52.0" class="m b">Browser</text><text x="90.0" y="71.0" class="m s">runs HTML and JS</text>
+<rect x="270" y="20" width="170" height="70" rx="8" class="box"/><text x="355.0" y="52.0" class="m b">Web server</text><text x="355.0" y="71.0" class="m s">runs your code</text>
+<rect x="535" y="20" width="170" height="70" rx="8" class="box"/><text x="620.0" y="52.0" class="m b">Database</text><text x="620.0" y="71.0" class="m s">stores the data</text>
+<path d="M177 43L258.0 43.0" class="line "/><polygon points="268.0,43.0 258.0,48.0 258.0,38.0" class="tip "/>
+<path d="M268 69L187.0 69.0" class="line "/><polygon points="177.0,69.0 187.0,64.0 187.0,74.0" class="tip "/>
+<text x="222" y="33" class="m s">request</text>
+<text x="222" y="88" class="m s">response</text>
+<path d="M442 43L523.0 43.0" class="line "/><polygon points="533.0,43.0 523.0,48.0 523.0,38.0" class="tip "/>
+<path d="M533 69L452.0 69.0" class="line "/><polygon points="442.0,69.0 452.0,64.0 452.0,74.0" class="tip "/>
+<text x="487" y="33" class="m s">query</text>
+<text x="487" y="88" class="m s">rows</text>
+<path d="M90 168L90.0 104.0" class="line evil"/><polygon points="90.0,94.0 95.0,104.0 85.0,104.0" class="tip evil"/>
+<path d="M355 168L355.0 104.0" class="line evil"/><polygon points="355.0,94.0 360.0,104.0 350.0,104.0" class="tip evil"/>
+<path d="M620 168L620.0 104.0" class="line evil"/><polygon points="620.0,94.0 625.0,104.0 615.0,104.0" class="tip evil"/>
+<rect x="5" y="170" width="170" height="70" rx="8" class="bad"/><text x="90.0" y="202.0" class="m b">XSS</text><text x="90.0" y="221.0" class="m s">script runs in the page</text>
+<rect x="255" y="170" width="200" height="70" rx="8" class="bad"/><text x="355.0" y="202.0" class="m b">Broken access control</text><text x="355.0" y="221.0" class="m s">no permission check</text>
+<rect x="535" y="170" width="170" height="70" rx="8" class="bad"/><text x="620.0" y="202.0" class="m b">SQL injection</text><text x="620.0" y="221.0" class="m s">input becomes code</text>
+</svg>

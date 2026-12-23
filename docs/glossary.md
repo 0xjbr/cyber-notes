@@ -1,0 +1,79 @@
+---
+title: Glossary
+---
+
+# Glossary
+
+Short meanings for words that come up often.
+
+**Attack surface**
+:   All the places where someone could try to get in.
+
+**Authentication**
+:   Proving who you are, for example with a password or a fingerprint.
+
+**Authorization**
+:   Deciding what you may do after you have proved who you are.
+
+**Backup**
+:   A spare copy of your data, kept somewhere else.
+
+**Ciphertext**
+:   Data after encryption. It looks like random characters.
+
+**CVE**
+:   A public ID number for a known weakness, such as CVE-2021-44228.
+
+**Encryption**
+:   Scrambling data with a key so that only someone with the right key can read it.
+
+**Exploit**
+:   Code or a method that takes advantage of a vulnerability.
+
+**Firewall**
+:   A filter that allows or blocks network traffic based on rules.
+
+**Hash**
+:   A fixed-size fingerprint of some data. Change the data and the fingerprint changes too.
+
+**Incident**
+:   An event that harms security, or is about to.
+
+**Least privilege**
+:   Giving each person or program only the access it needs.
+
+**Malware**
+:   Software made to cause harm.
+
+**MFA**
+:   Multi-factor authentication: two or more different kinds of proof, such as a password plus a code from your phone.
+
+**Patch**
+:   An update that fixes a weakness or a bug.
+
+**Phishing**
+:   A fake message that tricks you into giving away a password, money or access.
+
+**Port**
+:   A numbered door on a computer. Each network service listens on one, such as 443 for HTTPS.
+
+**Ransomware**
+:   Malware that locks your files and asks for money.
+
+**Risk**
+:   How likely something bad is, combined with how much it would hurt.
+
+**SIEM**
+:   A system that collects logs from many places and raises alerts.
+
+**SOC**
+:   Security operations centre: the team that watches for attacks and responds.
+
+**Threat**
+:   Anything that could cause harm, such as a criminal, a mistake or a flood.
+
+**Vulnerability**
+:   A weakness that a threat could use.
+
+**Zero-day**
+:   A vulnerability that attackers know about before a fix exists.
