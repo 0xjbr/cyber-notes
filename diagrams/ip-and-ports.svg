@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 710 300" role="img" aria-label="A laptop with IP address 192.168.1.20 connects from port 51000 to port 443 on a server with IP address 203.0.113.10. The server also listens on port 22, and port 3389 is closed">
+<rect x="5" y="80" width="230" height="140" rx="8" class="box"/><text x="120.0" y="112.0" class="m b">Your laptop</text><text x="120.0" y="132.0" class="m s">IP 192.168.1.20</text>
+<rect x="45" y="150" width="150" height="50" rx="8" class="box"/><text x="120.0" y="180.0" class="m s">port 51000</text>
+<rect x="475" y="10" width="230" height="280" rx="8" class="box"/><text x="590.0" y="40.0" class="m b">Web server</text><text x="590.0" y="60.0" class="m s">IP 203.0.113.10</text>
+<rect x="500" y="80" width="180" height="55" rx="8" class="box"/><text x="590.0" y="112.0" class="m s">22: SSH, open</text>
+<rect x="500" y="150" width="180" height="50" rx="8" class="box"/><text x="590.0" y="180.0" class="m b">443: HTTPS</text>
+<rect x="500" y="215" width="180" height="55" rx="8" class="box"/><text x="590.0" y="247.0" class="m s">3389: closed</text>
+<path d="M197 165L488.0 165.0" class="line "/><polygon points="498.0,165.0 488.0,170.0 488.0,160.0" class="tip "/>
+<path d="M498 187L207.0 187.0" class="line "/><polygon points="197.0,187.0 207.0,182.0 207.0,192.0" class="tip "/>
+<text x="355" y="153" class="m s">request to port 443</text>
+<text x="355" y="212" class="m s">reply to port 51000</text>
+</svg>

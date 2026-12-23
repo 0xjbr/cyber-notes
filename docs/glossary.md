@@ -39,6 +39,9 @@ Short meanings for words that come up often.
 **Incident**
 :   An event that harms security, or is about to.
 
+**IP address**
+:   A number that a network gives to a device so data can reach it.
+
 **Least privilege**
 :   Giving each person or program only the access it needs.
 
@@ -57,8 +60,14 @@ Short meanings for words that come up often.
 **Port**
 :   A numbered door on a computer. Each network service listens on one, such as 443 for HTTPS.
 
+**Private address**
+:   An IP address used only inside a home or office network.
+
 **Ransomware**
 :   Malware that locks your files and asks for money.
+
+**RDP**
+:   Remote Desktop Protocol: seeing and controlling a Windows computer from far away.
 
 **Risk**
 :   How likely something bad is, combined with how much it would hurt.
@@ -69,8 +78,17 @@ Short meanings for words that come up often.
 **SOC**
 :   Security operations centre: the team that watches for attacks and responds.
 
+**SSH**
+:   Secure Shell: an encrypted way to control a computer by typing commands.
+
+**TCP**
+:   Transmission Control Protocol: a common way to send data reliably between programs.
+
 **Threat**
 :   Anything that could cause harm, such as a criminal, a mistake or a flood.
+
+**VPN**
+:   Virtual private network: a private, encrypted tunnel over another network.
 
 **Vulnerability**
 :   A weakness that a threat could use.
