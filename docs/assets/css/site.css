@@ -133,3 +133,8 @@
 .md-typeset .md-button:is(:hover, :focus) { background: var(--md-accent-fg-color); border-color: var(--md-accent-fg-color); color: var(--md-default-bg-color); }
 
 .md-content__inner:has(.home-intro) { max-width: 50rem; margin-inline: auto; }
+
+/* Phones: drawings keep a readable size and scroll sideways. */
+@media (max-width: 38rem) {
+  .md-typeset figure.drawing::before { content: "Swipe to see the whole drawing"; display: block; position: sticky; left: 0; width: max-content; margin-bottom: .5rem; font-size: .66rem; color: var(--md-default-fg-color--light); }
+}
