@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 710 290" role="img" aria-label="Encryption goes both ways: a message becomes ciphertext, and a key turns it back. Hashing goes one way: a message becomes a hash, and nothing turns the hash back into the message">
+<text x="5" y="22" class="b">Encryption: two ways</text>
+<rect x="5" y="38" width="190" height="70" rx="8" class="box"/><text x="100.0" y="70" class="m b">Message</text><text x="100.0" y="89" class="m s">Meet at 9</text>
+<rect x="515" y="38" width="190" height="70" rx="8" class="box"/><text x="610.0" y="70" class="m b">Ciphertext</text><text x="610.0" y="89" class="m s">unreadable</text>
+<path d="M197 58L503 58" class="line good"/><polygon points="513,58 503,63 503,53" class="tip good"/>
+<path d="M513 90L207 90" class="line good"/><polygon points="197,90 207,85 207,95" class="tip good"/>
+<text x="355" y="48" class="m s">lock with a key</text>
+<text x="355" y="110" class="m s">unlock with the key</text>
+<text x="5" y="162" class="b">Hashing: one way</text>
+<rect x="5" y="178" width="190" height="70" rx="8" class="box"/><text x="100.0" y="210" class="m b">Message</text><text x="100.0" y="229" class="m s">Meet at 9</text>
+<rect x="515" y="178" width="190" height="70" rx="8" class="safe"/><text x="610.0" y="210" class="m b">Hash</text><text x="610.0" y="229" class="m s">fixed-length fingerprint</text>
+<path d="M197 198L503 198" class="line good"/><polygon points="513,198 503,203 503,193" class="tip good"/>
+<text x="355" y="188" class="m s">hash function, no key</text>
+<path d="M513 232L207 232" class="line evil"/><polygon points="197,232 207,227 207,237" class="tip evil"/>
+<text x="355" y="268" class="m badt">no way back</text>
+</svg>

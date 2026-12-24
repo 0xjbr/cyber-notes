@@ -36,6 +36,9 @@ Short meanings for words that come up often.
 **Hash**
 :   A fixed-size fingerprint of some data. Change the data and the fingerprint changes too.
 
+**Hash function**
+:   A method that turns any data into a hash. It can't practically be reversed.
+
 **Incident**
 :   An event that harms security, or is about to.
 
@@ -71,6 +74,9 @@ Short meanings for words that come up often.
 
 **Risk**
 :   How likely something bad is, combined with how much it would hurt.
+
+**Salt**
+:   A random value added to a password before hashing, so equal passwords get different hashes.
 
 **SIEM**
 :   A system that collects logs from many places and raises alerts.

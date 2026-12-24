@@ -38,7 +38,7 @@ Topics planned for the first weeks. The order can change, and ticked topics are 
 
 ## Cryptography
 
-- [ ] Hashing and encryption are different things
+- [x] [Hashing and encryption are different things](cryptography/hashing-and-encryption.md)
 - [ ] Symmetric and asymmetric keys
 - [ ] How passwords should be stored
 - [ ] What HTTPS protects, and what it doesn't
