@@ -60,7 +60,7 @@ Topics planned for the first weeks. The order can change, and ticked topics are 
 
 - [ ] Types of malware
 - [ ] How ransomware works
-- [ ] Phishing, step by step
+- [x] [Phishing, step by step](malware-forensics/phishing-step-by-step.md)
 
 ## Cloud security
 

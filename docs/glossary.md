@@ -54,6 +54,9 @@ Short meanings for words that come up often.
 **MFA**
 :   Multi-factor authentication: two or more different kinds of proof, such as a password plus a code from your phone.
 
+**Passkey**
+:   A sign-in key kept on your device that you approve with your screen lock. It replaces typing a password and resists fake sites.
+
 **Patch**
 :   An update that fixes a weakness or a bug.
 
@@ -83,6 +86,9 @@ Short meanings for words that come up often.
 
 **SOC**
 :   Security operations centre: the team that watches for attacks and responds.
+
+**Social engineering**
+:   Tricking people, instead of machines, into doing something that helps an attacker.
 
 **SSH**
 :   Secure Shell: an encrypted way to control a computer by typing commands.
