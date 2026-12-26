@@ -33,6 +33,9 @@ Short meanings for words that come up often.
 **Firewall**
 :   A filter that allows or blocks network traffic based on rules.
 
+**Group**
+:   A named set of users who can be given the same access.
+
 **Hash**
 :   A fixed-size fingerprint of some data. Change the data and the fingerprint changes too.
 
@@ -60,6 +63,9 @@ Short meanings for words that come up often.
 **Patch**
 :   An update that fixes a weakness or a bug.
 
+**Permissions**
+:   Rules that say who may read, change or run a file.
+
 **Phishing**
 :   A fake message that tricks you into giving away a password, money or access.
 
@@ -77,6 +83,9 @@ Short meanings for words that come up often.
 
 **Risk**
 :   How likely something bad is, combined with how much it would hurt.
+
+**Root**
+:   The all-powerful administrator account on Linux and similar systems.
 
 **Salt**
 :   A random value added to a password before hashing, so equal passwords get different hashes.

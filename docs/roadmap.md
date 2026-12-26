@@ -24,7 +24,7 @@ Topics planned for the first weeks. The order can change, and ticked topics are 
 
 ## Linux and systems
 
-- [ ] Users, groups and permissions
+- [x] [Users, groups and permissions](linux/users-groups-permissions.md)
 - [ ] Processes and services
 - [ ] Reading log files
 
