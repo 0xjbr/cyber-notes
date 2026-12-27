@@ -21,6 +21,9 @@ Short meanings for words that come up often.
 **Ciphertext**
 :   Data after encryption. It looks like random characters.
 
+**Cookie**
+:   A small piece of text that a website asks your browser to keep and send back.
+
 **CVE**
 :   A public ID number for a known weakness, such as CVE-2021-44228.
 
@@ -41,6 +44,9 @@ Short meanings for words that come up often.
 
 **Hash function**
 :   A method that turns any data into a hash. It can't practically be reversed.
+
+**HTTPS**
+:   The encrypted way a browser talks to a website.
 
 **Incident**
 :   An event that harms security, or is about to.
@@ -89,6 +95,15 @@ Short meanings for words that come up often.
 
 **Salt**
 :   A random value added to a password before hashing, so equal passwords get different hashes.
+
+**Session**
+:   A website's memory of your visit, for example that you are signed in.
+
+**Session hijacking**
+:   Using someone else's session, usually by stealing its ID.
+
+**Session ID**
+:   A long random value that tells a website which session is yours.
 
 **SIEM**
 :   A system that collects logs from many places and raises alerts.

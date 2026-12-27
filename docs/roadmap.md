@@ -30,7 +30,7 @@ Topics planned for the first weeks. The order can change, and ticked topics are 
 
 ## Web security
 
-- [ ] Cookies and sessions
+- [x] [Cookies and sessions](web-security/cookies-and-sessions.md)
 - [ ] SQL injection
 - [ ] Cross-site scripting (XSS)
 - [ ] Broken access control
