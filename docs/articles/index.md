@@ -9,4 +9,4 @@ description: "Longer cybersecurity articles by Saud Aljabri (0xjbr): exploited v
 
 <!-- articles -->
 
-You can follow new articles with the [feed](../feed.xml).
+You can follow new articles with the <a href="../feed.xml">feed</a>.
