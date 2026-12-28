@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+
+{% block htmltitle %}
+  {% if page and page.is_homepage %}
+    <title>{{ config.site_name }}: learn cybersecurity one day at a time</title>
+  {% else %}
+    {{ super() }}
+  {% endif %}
+{% endblock %}
+
+{% block extrahead %}
+  <link rel="alternate" type="application/rss+xml" title="Articles by 0xjbr" href="{{ 'feed.xml' | url }}">
+  {% if seo %}
+    <meta property="og:site_name" content="{{ config.site_name | e }}">
+    <meta property="og:type" content="{{ seo.type }}">
+    <meta property="og:title" content="{{ seo.title | e }}">
+    <meta property="og:description" content="{{ seo.description | e }}">
+    <meta property="og:url" content="{{ page.canonical_url }}">
+    <meta property="og:image" content="{{ seo.image }}">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:creator" content="@0xjbr">
+    {% if seo.schema %}<script type="application/ld+json">{{ seo.schema }}</script>{% endif %}
+  {% endif %}
+{% endblock %}

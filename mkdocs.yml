@@ -1,6 +1,6 @@
-site_name: Cyber Notes
+site_name: Cyber Notes by 0xjbr
 site_url: https://0xjbr.github.io/cyber-notes/
-site_description: One cybersecurity idea a day, in simple English, with drawings.
+site_description: One cybersecurity idea a day, in simple English, with drawings. By Saud Aljabri (0xjbr).
 site_author: Saud Aljabri
 repo_url: https://github.com/0xjbr/cyber-notes
 repo_name: 0xjbr/cyber-notes
@@ -11,6 +11,7 @@ copyright: >-
 
 theme:
   name: material
+  custom_dir: overrides
   language: en
   logo: assets/img/logo.svg
   favicon: assets/img/logo.svg
