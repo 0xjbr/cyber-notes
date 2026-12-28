@@ -21,6 +21,12 @@ Short meanings for words that come up often.
 **Ciphertext**
 :   Data after encryption. It looks like random characters.
 
+**Cloud**
+:   Computers run by another company that you use over the internet.
+
+**Cloud provider**
+:   The company that runs a cloud service.
+
 **Cookie**
 :   A small piece of text that a website asks your browser to keep and send back.
 
@@ -48,6 +54,9 @@ Short meanings for words that come up often.
 **HTTPS**
 :   The encrypted way a browser talks to a website.
 
+**IaaS**
+:   Infrastructure as a service: you rent virtual machines and manage what runs on them.
+
 **Incident**
 :   An event that harms security, or is about to.
 
@@ -62,6 +71,9 @@ Short meanings for words that come up often.
 
 **MFA**
 :   Multi-factor authentication: two or more different kinds of proof, such as a password plus a code from your phone.
+
+**PaaS**
+:   Platform as a service: you bring your app and the provider runs the system under it.
 
 **Passkey**
 :   A sign-in key kept on your device that you approve with your screen lock. It replaces typing a password and resists fake sites.
@@ -93,8 +105,14 @@ Short meanings for words that come up often.
 **Root**
 :   The all-powerful administrator account on Linux and similar systems.
 
+**SaaS**
+:   Software as a service: ready software that you use online, such as web email.
+
 **Salt**
 :   A random value added to a password before hashing, so equal passwords get different hashes.
+
+**Shared responsibility**
+:   The split of security jobs between a cloud provider and its customer.
 
 **Session**
 :   A website's memory of your visit, for example that you are signed in.
@@ -122,6 +140,9 @@ Short meanings for words that come up often.
 
 **Threat**
 :   Anything that could cause harm, such as a criminal, a mistake or a flood.
+
+**Virtual machine**
+:   A computer made by software, running on a real computer.
 
 **VPN**
 :   Virtual private network: a private, encrypted tunnel over another network.

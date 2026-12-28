@@ -64,7 +64,7 @@ Topics planned for the first weeks. The order can change, and ticked topics are 
 
 ## Cloud security
 
-- [ ] Shared responsibility
+- [x] [Shared responsibility in the cloud](cloud/shared-responsibility.md)
 - [ ] Identity and access in the cloud
 
 ## Governance and risk
