@@ -51,7 +51,7 @@ Topics planned for the first weeks. The order can change, and ticked topics are 
 
 ## Blue team and SOC
 
-- [ ] What a SOC does all day
+- [x] [What a SOC does all day](blue-team/what-a-soc-does.md)
 - [ ] SIEM in simple words
 - [ ] MITRE ATT&CK
 - [ ] The incident response cycle

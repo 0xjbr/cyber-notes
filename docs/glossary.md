@@ -6,6 +6,9 @@ title: Glossary
 
 Short meanings for words that come up often.
 
+**Alert**
+:   A message that a security rule matched and someone should check.
+
 **Attack surface**
 :   All the places where someone could try to get in.
 
@@ -36,8 +39,14 @@ Short meanings for words that come up often.
 **Encryption**
 :   Scrambling data with a key so that only someone with the right key can read it.
 
+**Event**
+:   Something that happens on a computer or network, such as a sign-in.
+
 **Exploit**
 :   Code or a method that takes advantage of a vulnerability.
+
+**False positive**
+:   An alert about something that turns out to be harmless.
 
 **Firewall**
 :   A filter that allows or blocks network traffic based on rules.
@@ -66,6 +75,9 @@ Short meanings for words that come up often.
 **Least privilege**
 :   Giving each person or program only the access it needs.
 
+**Log**
+:   A record that a system writes when something happens.
+
 **Malware**
 :   Software made to cause harm.
 
@@ -86,6 +98,9 @@ Short meanings for words that come up often.
 
 **Phishing**
 :   A fake message that tricks you into giving away a password, money or access.
+
+**Playbook**
+:   A step-by-step plan for handling a common kind of problem.
 
 **Port**
 :   A numbered door on a computer. Each network service listens on one, such as 443 for HTTPS.
@@ -140,6 +155,12 @@ Short meanings for words that come up often.
 
 **Threat**
 :   Anything that could cause harm, such as a criminal, a mistake or a flood.
+
+**Threat hunting**
+:   Searching for attackers that the automatic rules did not catch.
+
+**Triage**
+:   Checking alerts and deciding which one to handle first.
 
 **Virtual machine**
 :   A computer made by software, running on a real computer.
