@@ -46,7 +46,7 @@ Topics planned for the first weeks. The order can change, and ticked topics are 
 ## Ethical hacking
 
 - [ ] The steps of a penetration test
-- [ ] Rules of engagement
+- [x] [Rules of engagement](ethical-hacking/rules-of-engagement.md)
 - [ ] Bug bounty basics
 
 ## Blue team and SOC

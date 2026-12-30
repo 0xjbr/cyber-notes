@@ -93,6 +93,9 @@ Short meanings for words that come up often.
 **Patch**
 :   An update that fixes a weakness or a bug.
 
+**Penetration test**
+:   A planned and permitted attack on a system to find its weak points.
+
 **Permissions**
 :   Rules that say who may read, change or run a file.
 
@@ -120,14 +123,17 @@ Short meanings for words that come up often.
 **Root**
 :   The all-powerful administrator account on Linux and similar systems.
 
+**Rules of engagement**
+:   The written limits of a security test: what is allowed, where, when and by whom.
+
 **SaaS**
 :   Software as a service: ready software that you use online, such as web email.
 
 **Salt**
 :   A random value added to a password before hashing, so equal passwords get different hashes.
 
-**Shared responsibility**
-:   The split of security jobs between a cloud provider and its customer.
+**Scope**
+:   The list of what may be tested, and what may not.
 
 **Session**
 :   A website's memory of your visit, for example that you are signed in.
@@ -137,6 +143,9 @@ Short meanings for words that come up often.
 
 **Session ID**
 :   A long random value that tells a website which session is yours.
+
+**Shared responsibility**
+:   The split of security jobs between a cloud provider and its customer.
 
 **SIEM**
 :   A system that collects logs from many places and raises alerts.

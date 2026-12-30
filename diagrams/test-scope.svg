@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 710 300" role="img" aria-label="A test scope for a shop. In scope: the shop website and the test server. Out of scope: the payroll system, the email service run by another company, and the staff">
+<text x="175" y="24" class="m b">In scope: may be tested</text>
+<text x="535" y="24" class="m b">Out of scope: do not touch</text>
+<rect x="30" y="40" width="290" height="70" rx="8" class="box"/><text x="175.0" y="72.0" class="m b">Shop website</text><text x="175.0" y="91.0" class="m s">the client owns it</text>
+<rect x="30" y="125" width="290" height="70" rx="8" class="box"/><text x="175.0" y="157.0" class="m b">Test server</text><text x="175.0" y="176.0" class="m s">a copy made for testing</text>
+<rect x="390" y="40" width="290" height="70" rx="8" class="bad"/><text x="535.0" y="72.0" class="m b">Payroll system</text><text x="535.0" y="91.0" class="m s">too important to risk</text>
+<rect x="390" y="125" width="290" height="70" rx="8" class="bad"/><text x="535.0" y="157.0" class="m b">Email service</text><text x="535.0" y="176.0" class="m s">run by another company</text>
+<rect x="390" y="210" width="290" height="70" rx="8" class="bad"/><text x="535.0" y="242.0" class="m b">Staff</text><text x="535.0" y="261.0" class="m s">no fake messages to them</text>
+</svg>
