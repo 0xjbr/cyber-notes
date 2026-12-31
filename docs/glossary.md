@@ -9,6 +9,9 @@ Short meanings for words that come up often.
 **Alert**
 :   A message that a security rule matched and someone should check.
 
+**Asset**
+:   Something of value that you want to protect, such as data, a device or money.
+
 **Attack surface**
 :   All the places where someone could try to get in.
 
@@ -66,6 +69,9 @@ Short meanings for words that come up often.
 **IaaS**
 :   Infrastructure as a service: you rent virtual machines and manage what runs on them.
 
+**Impact**
+:   How bad the harm would be if something went wrong.
+
 **Incident**
 :   An event that harms security, or is about to.
 
@@ -74,6 +80,9 @@ Short meanings for words that come up often.
 
 **Least privilege**
 :   Giving each person or program only the access it needs.
+
+**Likelihood**
+:   How likely it is that something will happen.
 
 **Log**
 :   A record that a system writes when something happens.

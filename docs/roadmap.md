@@ -9,7 +9,7 @@ Topics planned for the first weeks. The order can change, and ticked topics are 
 ## Foundations
 
 - [x] [The CIA triad](foundations/cia-triad.md)
-- [ ] Threat, vulnerability and risk
+- [x] [Threat, vulnerability and risk](foundations/threat-vulnerability-risk.md)
 - [ ] Authentication and authorization
 - [ ] Least privilege
 - [ ] Defence in depth
