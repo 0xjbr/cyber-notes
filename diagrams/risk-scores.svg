@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 710 320" role="img" aria-label="A three by three risk grid for a small office. A reused email password scores high, a lost laptop with an encrypted disk scores medium, and a broken office screen scores low">
+<text x="5" y="20" class="b">Likelihood</text>
+<text x="108" y="76" class="s" text-anchor="end">High</text>
+<rect x="125" y="35" width="187" height="72" rx="6" class="box"/>
+<text x="218" y="77" class="m b">Medium</text>
+<rect x="320" y="35" width="187" height="72" rx="6" class="bad"/>
+<text x="413" y="77" class="m b">High</text>
+<rect x="515" y="35" width="187" height="72" rx="6" class="bad"/>
+<text x="608" y="66" class="m b">High</text><text x="608" y="90" class="m s">A: reused password</text>
+<text x="108" y="156" class="s" text-anchor="end">Medium</text>
+<rect x="125" y="115" width="187" height="72" rx="6" class="safe"/>
+<text x="218" y="146" class="m b">Low</text><text x="218" y="170" class="m s">C: broken screen</text>
+<rect x="320" y="115" width="187" height="72" rx="6" class="box"/>
+<text x="413" y="157" class="m b">Medium</text>
+<rect x="515" y="115" width="187" height="72" rx="6" class="bad"/>
+<text x="608" y="157" class="m b">High</text>
+<text x="108" y="236" class="s" text-anchor="end">Low</text>
+<rect x="125" y="195" width="187" height="72" rx="6" class="safe"/>
+<text x="218" y="237" class="m b">Low</text>
+<rect x="320" y="195" width="187" height="72" rx="6" class="safe"/>
+<text x="413" y="237" class="m b">Low</text>
+<rect x="515" y="195" width="187" height="72" rx="6" class="box"/>
+<text x="608" y="226" class="m b">Medium</text><text x="608" y="250" class="m s">B: lost laptop</text>
+<text x="218" y="287" class="m s">Low</text>
+<text x="413" y="287" class="m s">Medium</text>
+<text x="608" y="287" class="m s">High</text>
+<text x="413" y="312" class="m b">Impact</text>
+</svg>

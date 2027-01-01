@@ -36,6 +36,9 @@ Short meanings for words that come up often.
 **Cookie**
 :   A small piece of text that a website asks your browser to keep and send back.
 
+**Control**
+:   Anything that lowers a risk, such as MFA or a backup.
+
 **CVE**
 :   A public ID number for a known weakness, such as CVE-2021-44228.
 
@@ -126,8 +129,14 @@ Short meanings for words that come up often.
 **RDP**
 :   Remote Desktop Protocol: seeing and controlling a Windows computer from far away.
 
+**Residual risk**
+:   The risk that is left after you have added your controls.
+
 **Risk**
 :   How likely something bad is, combined with how much it would hurt.
+
+**Risk matrix**
+:   A grid of likelihood against impact that gives each risk a level.
 
 **Root**
 :   The all-powerful administrator account on Linux and similar systems.

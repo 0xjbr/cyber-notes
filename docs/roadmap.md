@@ -69,6 +69,6 @@ Topics planned for the first weeks. The order can change, and ticked topics are 
 
 ## Governance and risk
 
-- [ ] Scoring a risk
+- [x] [Scoring a risk](grc/scoring-a-risk.md)
 - [ ] NIST CSF and ISO 27001
 - [ ] Saudi rules: NCA ECC and PDPL
