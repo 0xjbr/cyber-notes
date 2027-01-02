@@ -24,6 +24,9 @@ Short meanings for words that come up often.
 **Backup**
 :   A spare copy of your data, kept somewhere else.
 
+**Cache poisoning**
+:   Tricking a resolver into saving a false DNS answer.
+
 **Ciphertext**
 :   Data after encryption. It looks like random characters.
 
@@ -41,6 +44,15 @@ Short meanings for words that come up often.
 
 **CVE**
 :   A public ID number for a known weakness, such as CVE-2021-44228.
+
+**DNS**
+:   Domain Name System: it turns names such as example.com into IP addresses.
+
+**DNSSEC**
+:   Digital signatures on DNS records, so changed data can be rejected.
+
+**Domain name**
+:   A name such as example.com that stands for a service on the internet.
 
 **Encryption**
 :   Scrambling data with a key so that only someone with the right key can read it.
@@ -132,6 +144,9 @@ Short meanings for words that come up often.
 **Residual risk**
 :   The risk that is left after you have added your controls.
 
+**Resolver**
+:   A server that finds DNS answers for your device.
+
 **Risk**
 :   How likely something bad is, combined with how much it would hurt.
 
@@ -188,6 +203,9 @@ Short meanings for words that come up often.
 
 **Triage**
 :   Checking alerts and deciding which one to handle first.
+
+**TTL**
+:   Time to live: how many seconds a saved DNS answer may be kept.
 
 **Virtual machine**
 :   A computer made by software, running on a real computer.

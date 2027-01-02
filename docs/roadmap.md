@@ -18,7 +18,7 @@ Topics planned for the first weeks. The order can change, and ticked topics are 
 
 - [x] [IP addresses and ports](networking/ip-addresses-and-ports.md)
 - [ ] What happens when you open a website
-- [ ] DNS, the phone book of the internet
+- [x] [DNS, the phone book of the internet](networking/dns.md)
 - [ ] TCP and UDP
 - [ ] What a firewall does
 
